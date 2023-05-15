@@ -20,7 +20,21 @@
 
 # Admin - Stopping a world
 
+Any 'Stopped' worlds will not feature on the main page
+
 ![image](https://github.com/crafty-monster/rocky/assets/534414/d1794e52-2eb9-49ba-89a1-2cc8f1840237)
+
+# Admin - Deleting a 'Stopped' World
+
+![image](https://github.com/crafty-monster/rocky/assets/534414/e8aea22e-7c33-41c0-b578-72d63c850663)
+
+# Admin - Opening a Command terminal for a running World
+
+![image](https://github.com/crafty-monster/rocky/assets/534414/c1fb95f1-8877-47b0-bfb0-a010316810e0)
+
+# Admin - Running Commands
+
+![image](https://github.com/crafty-monster/rocky/assets/534414/d8b11afd-7b3e-4fc9-a345-f13a85bc9109)
 
 # Main page - Viewing worlds created
 
@@ -36,15 +50,4 @@ Notice that any 'Stopped' worlds are not displayed in the main page.
 
 ![image](https://github.com/crafty-monster/rocky/assets/534414/b3c97139-95cb-4a4a-862b-b13786c71079)
 
-# Admin - Deleting a 'Stopped' World
-
-![image](https://github.com/crafty-monster/rocky/assets/534414/e8aea22e-7c33-41c0-b578-72d63c850663)
-
-# Admin - Opening a Command terminal for a running World
-
-![image](https://github.com/crafty-monster/rocky/assets/534414/c1fb95f1-8877-47b0-bfb0-a010316810e0)
-
-# Admin - Running Commands
-
-![image](https://github.com/crafty-monster/rocky/assets/534414/d8b11afd-7b3e-4fc9-a345-f13a85bc9109)
 
