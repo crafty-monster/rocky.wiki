@@ -1,6 +1,6 @@
 # Fresh install
 
-![image](https://user-images.githubusercontent.com/534414/232326234-2a5ba5f4-191f-4574-9986-01292fe73d08.png)
+![image](https://github.com/crafty-monster/rocky/assets/534414/c5d4277e-753a-4cf5-92cc-a7c9208a791f)
 
 # Login screen
 
