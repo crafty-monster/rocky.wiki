@@ -13,3 +13,23 @@
 # Admin - First world created
 
 ![image](https://user-images.githubusercontent.com/534414/232326442-a57042dd-348d-4eb5-9d68-7b07b1847c34.png)
+
+# Admin - Several worlds created
+
+![image](https://github.com/crafty-monster/rocky/assets/534414/65b1de0c-62c6-47af-8df8-63fe3c8c50e1)
+
+# Admin - Stopping a world
+
+![image](https://github.com/crafty-monster/rocky/assets/534414/d1794e52-2eb9-49ba-89a1-2cc8f1840237)
+
+# Main page - Viewing worlds created
+
+Notice that any 'Stopped' worlds are not displayed in the main page.
+
+![image](https://github.com/crafty-monster/rocky/assets/534414/3acd5686-e8fa-4c94-8795-891d7e7c7e25)
+
+# Admin - Deleting a 'Stopped' World
+
+![image](https://github.com/crafty-monster/rocky/assets/534414/e8aea22e-7c33-41c0-b578-72d63c850663)
+
+
