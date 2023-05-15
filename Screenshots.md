@@ -42,7 +42,7 @@ Notice that any 'Stopped' worlds are not displayed in the main page.
 
 # Admin - Opening a Command terminal for a running World
 
-![image](https://github.com/crafty-monster/rocky/assets/534414/b41ed6e8-06ac-46a2-85cc-f6ec433c9392)
+![image](https://github.com/crafty-monster/rocky/assets/534414/c1fb95f1-8877-47b0-bfb0-a010316810e0)
 
 # Admin - Running Commands
 
