@@ -42,7 +42,7 @@ Notice that any 'Stopped' worlds are not displayed in the main page.
 
 ![image](https://github.com/crafty-monster/rocky/assets/534414/3acd5686-e8fa-4c94-8795-891d7e7c7e25)
 
-# Main Page - Opening up a world server in Minecraft
+# Main Page - Opening up a world in Minecraft
 
 ![image](https://github.com/crafty-monster/rocky/assets/534414/4b22f152-61ac-4bfb-bbb0-9b19fe213f89)
 
