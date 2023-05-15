@@ -36,3 +36,7 @@ Notice that any 'Stopped' worlds are not displayed in the main page.
 
 ![image](https://github.com/crafty-monster/rocky/assets/534414/b41ed6e8-06ac-46a2-85cc-f6ec433c9392)
 
+# Admin - Running Commands
+
+![image](https://github.com/crafty-monster/rocky/assets/534414/d8b11afd-7b3e-4fc9-a345-f13a85bc9109)
+
