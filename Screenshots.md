@@ -32,4 +32,7 @@ Notice that any 'Stopped' worlds are not displayed in the main page.
 
 ![image](https://github.com/crafty-monster/rocky/assets/534414/e8aea22e-7c33-41c0-b578-72d63c850663)
 
+# Admin - Opening a Command terminal for a running World
+
+![image](https://github.com/crafty-monster/rocky/assets/534414/b41ed6e8-06ac-46a2-85cc-f6ec433c9392)
 
